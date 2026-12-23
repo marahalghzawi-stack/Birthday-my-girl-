@@ -1,10 +1,11 @@
+
 import React from "react";
 import Typewriter from "typewriter-effect";
-import { useNavigate } from "react-router-dom"; 
+import { useNavigate } from "react-router-dom";
 import "../App.css";
 
 function Home() {
-  const navigate = useNavigate(); 
+  const navigate = useNavigate();
 
   return (
     <div className="app">
@@ -12,7 +13,7 @@ function Home() {
         <div className="text">
           <Typewriter
             options={{
-              strings: ["HAPPY BIRTHDAY 🎂"],
+              strings: ["عامك سعيد يا رفيقة الروح ❤️"],
               autoStart: true,
               loop: true,
               delay: 100,
@@ -20,6 +21,7 @@ function Home() {
             }}
           />
         </div>
+
         <button className="btn" onClick={() => navigate("/letter")}>
           Next
         </button>
