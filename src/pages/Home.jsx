@@ -7,6 +7,10 @@ import "../App.css";
 function Home() {
   const navigate = useNavigate();
 
+  const openLetter = () => {
+    navigate("/letter", { state: { playMusic: true } });
+  };
+
   return (
     <div className="app">
       <div className="text-container">
@@ -22,7 +26,7 @@ function Home() {
           />
         </div>
 
-        <button className="btn" onClick={() => navigate("/letter")}>
+        <button className="btn" onClick={openLetter}>
           Next
         </button>
       </div>
@@ -31,3 +35,4 @@ function Home() {
 }
 
 export default Home;
+
