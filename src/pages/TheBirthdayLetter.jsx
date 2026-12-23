@@ -38,24 +38,24 @@ function TheBirthdayLetter() {
                 <p>needs more?</p>
             </div>
             <div className="img-btn">
-                <button className="img-button" onClick={() => openPopup("img/thanks-letter.png")}>
-                    <img src="img/letter2.png" alt="letter" className="img-small"/>
-                    <span className="btn-text">thanks</span>
+                <button className="img-button" onClick={() => openPopup("/img/always-here.jpeg")}>
+                    <img src="/img/letter2.png" alt="letter" className="img-small"/>
+                    <span className="btn-text">always here</span>
                 </button>
-                <button className="img-button" onClick={() => openPopup("img/sorry-letter.png")}>
-                    <img src="img/letter2.png" alt="letter" className="img-small"/>
-                    <span className="btn-text">sorry</span>
+                <button className="img-button" onClick={() => openPopup("/img/dear-soul.jpeg")}>
+                    <img src="/img/letter2.png" alt="letter" className="img-small"/>
+                    <span className="btn-text">dear soul</span>
                 </button>
             </div>
 
             <div className="img-btn">
-                <button className="img-button" onClick={() => openPopup("img/happy-letter.png")}>
-                    <img src="img/letter2.png" alt="letter" className="img-small"/>
+                <button className="img-button" onClick={() => openPopup("/img/happy-letter.jpeg")}>
+                    <img src="/img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">happy</span>
                 </button>
-                <button className="img-button" onClick={() => openPopup("img/sad-letter.png")}>
-                    <img src="img/letter2.png" alt="letter" className="img-small"/>
-                    <span className="btn-text">sad</span>
+                <button className="img-button" onClick={() => openPopup("/img/until-we-meet.jpeg")}>
+                    <img src="/img/letter2.png" alt="letter" className="img-small"/>
+                    <span className="btn-text">until we meet</span>
                 </button>
             </div>
 
