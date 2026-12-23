@@ -16,6 +16,15 @@ function TheBirthdayLetter() {
 
     return (
         <div className="app">
+            <iframe
+                title="Birthday song"
+                width="1"
+                height="1"
+                src="https://www.youtube.com/embed/60rlboK94mE?autoplay=1&loop=1&playlist=60rlboK94mE"
+                allow="autoplay; encrypted-media"
+                style={{ position: "absolute", opacity: 0, pointerEvents: "none" }}
+            />
+
             <div className="paper">
                 <div className="letter">
                     <p>Hi, happy birthday!</p>
@@ -89,3 +98,4 @@ function TheBirthdayLetter() {
 }
 
 export default TheBirthdayLetter;
+
