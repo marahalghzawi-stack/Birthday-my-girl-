@@ -1,5 +1,6 @@
+
 import React, { useState } from "react";
-import { useNavigate } from "react-router-dom"; 
+import { useNavigate } from "react-router-dom";
 
 function TheBirthdayLetter() {
     const navigate = useNavigate();
@@ -18,30 +19,41 @@ function TheBirthdayLetter() {
             <div className="paper">
                 <div className="letter">
                     <p>Hi, happy birthday!</p>
+
                     <p>
-                        u’re so amazing. u passed one more chapter in ur life. ik u can do it bcs i
-                        believe in you. see, you did it. i’m so proud of you. stay alive please, we need
-                        to catch up and celebrate our bday party in person. i miss you so much (hope you
-                        feel the same way). i’m still waiting your latest update, jut hit me through dm.
-                        u know exactly where to find me.
+                        You’re so amazing. You’ve made it through another chapter of your life,
+                        and I know you can do it because I believe in you. See? You did it!
+                        I’m so proud of you. Please stay alive; we still need to catch up and
+                        celebrate our birthdays in person. I miss you so much (and I hope you
+                        feel the same way).
                     </p>
+
                     <p>
-                        once more, enjoy ur new journey. hope Allah bless you and let happiness comes to
-                        you in every single seconds.
+                        I hope we never run out of things to talk about, no matter how far life
+                        takes us. I’ll always cherish our little friendship, and I can’t wait
+                        until we get to make more memories together.
                     </p>
-                    <p style={{ textAlign: "right" }}>with love,</p>
-                    <p style={{ textAlign: "right" }}>sky</p>
+
+                    <p>
+                        Once again, enjoy your new journey. I hope Allah blesses you and fills
+                        every second of your life with happiness.
+                    </p>
+
+                    <p style={{ textAlign: "right" }}>With love,</p>
+                    <p style={{ textAlign: "right" }}>HR</p>
                 </div>
             </div>
 
             <div className="title">
                 <p>needs more?</p>
             </div>
+
             <div className="img-btn">
                 <button className="img-button" onClick={() => openPopup("/img/always-here.jpeg")}>
                     <img src="/img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">always here</span>
                 </button>
+
                 <button className="img-button" onClick={() => openPopup("/img/dear-soul.jpeg")}>
                     <img src="/img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">dear soul</span>
@@ -53,6 +65,7 @@ function TheBirthdayLetter() {
                     <img src="/img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">happy</span>
                 </button>
+
                 <button className="img-button" onClick={() => openPopup("/img/until-we-meet.jpeg")}>
                     <img src="/img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">until we meet</span>
