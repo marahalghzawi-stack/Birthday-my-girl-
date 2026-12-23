@@ -1,29 +1,53 @@
 
-import React, { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import React, { useState, useEffect, useRef } from "react";
+import { useNavigate, useLocation } from "react-router-dom";
 
 function TheBirthdayLetter() {
     const navigate = useNavigate();
+    const location = useLocation();
     const [popupImage, setPopupImage] = useState(null);
+    const [playMusic, setPlayMusic] = useState(false);
+    const audioRef = useRef(null);
 
-    const openPopup = (imageSrc) => {
-        setPopupImage(imageSrc);
-    };
+    useEffect(() => {
+        if (location.state?.playMusic) {
+            setPlayMusic(true);
+        }
+    }, [location.state]);
 
-    const closePopup = () => {
-        setPopupImage(null);
-    };
+    const openPopup = (imageSrc) => setPopupImage(imageSrc);
+    const closePopup = () => setPopupImage(null);
 
     return (
         <div className="app">
-            <iframe
-                title="Birthday song"
-                width="1"
-                height="1"
-                src="https://www.youtube.com/embed/60rlboK94mE?autoplay=1&loop=1&playlist=60rlboK94mE"
-                allow="autoplay; encrypted-media"
-                style={{ position: "absolute", opacity: 0, pointerEvents: "none" }}
-            />
+            <div style={{
+                textAlign: "center",
+                direction: "rtl",
+                margin: "15px auto",
+                width: "90%"
+            }}>
+                <p>أغنية صغيرة إلك ♡</p>
+
+                <iframe
+                    ref={audioRef}
+                    title="Birthday song"
+                    width="100%"
+                    height="180"
+                    src={playMusic
+                        ? "https://www.youtube.com/embed/60rlboK94mE?autoplay=1&loop=1&playlist=60rlboK94mE&playsinline=1"
+                        : "https://www.youtube.com/embed/60rlboK94mE?loop=1&playlist=60rlboK94mE&playsinline=1"
+                    }
+                    allow="autoplay; encrypted-media"
+                    style={{ border: "none", borderRadius: "12px" }}
+                />
+
+                <button
+                    className="btn"
+                    onClick={() => setPlayMusic(true)}
+                >
+                    شغّلي الأغنية ♡
+                </button>
+            </div>
 
             <div className="paper">
                 <div className="letter">
